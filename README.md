@@ -61,7 +61,7 @@ Run `actual-mmi --help` at any time for a full list of commands and options. For
 
 - macOS with [MoneyMoney](https://moneymoney-app.com) installed
 - An [Actual Budget](https://actualbudget.org) server and budget
-- Node.js >= 22
+- Node.js >= 24
 
 ## Installation
 
