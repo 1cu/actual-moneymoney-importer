@@ -9,7 +9,7 @@ jobs:
         name: test (node ${{ matrix.node-version }})
         permissions:
             contents: read
-        runs-on: macos-latest
+        runs-on: ubuntu-latest
         strategy:
             matrix:
                 node-version: ['24.x', '26.x']
@@ -30,7 +30,7 @@ jobs:
     commitlint:
         permissions:
             contents: read
-        runs-on: macos-latest
+        runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v7
               with:

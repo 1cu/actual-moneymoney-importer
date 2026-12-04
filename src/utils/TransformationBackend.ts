@@ -261,7 +261,9 @@ export class AppleIntelligenceBackend implements TransformationBackend {
     private async _initSdk(): Promise<AppleIntelligenceSdk> {
         let sdk: AppleIntelligenceModule;
         try {
-            sdk = (await import('tsfm-sdk')) as AppleIntelligenceModule;
+            sdk = (await import(
+                'tsfm-sdk' as string
+            )) as AppleIntelligenceModule;
         } catch (importError) {
             const cause =
                 importError instanceof Error
