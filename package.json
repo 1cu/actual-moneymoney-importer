@@ -2,7 +2,7 @@
     "name": "actual-moneymoney-importer",
     "version": "2.20.0",
     "description": "An importer for syncing MoneyMoney accounts and transactions to Actual.",
-    "packageManager": "npm@11.12.1",
+    "packageManager": "npm@11.21.3",
     "scripts": {
         "build": "tsc",
         "generate:example-config": "node scripts/generate-example-config.js",
