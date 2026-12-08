@@ -2,7 +2,6 @@
     "name": "actual-moneymoney-importer",
     "version": "2.20.0",
     "description": "An importer for syncing MoneyMoney accounts and transactions to Actual.",
-    "packageManager": "npm@11.21.3",
     "scripts": {
         "build": "tsc",
         "generate:example-config": "node scripts/generate-example-config.js",
@@ -31,8 +30,8 @@
         "actual-mmi": "dist/index.js"
     },
     "allowScripts": {
-        "better-sqlite3@13.2.0": true,
-        "koffi@3.4.0": true
+        "better-sqlite3": true,
+        "koffi": true
     },
     "publishConfig": {
         "access": "public"
@@ -64,6 +63,13 @@
     },
     "engines": {
         "node": ">=24"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "npm",
+            "version": ">=11",
+            "onFail": "error"
+        }
     },
     "devDependencies": {
         "@actual-app/core": "^26.12.0",
